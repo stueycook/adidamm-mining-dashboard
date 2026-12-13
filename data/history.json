@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T08:16:58.638Z",
+    "btc": {
+      "price": 48537,
+      "change24h": 2.431915652520327,
+      "high24h": null,
+      "low24h": null
+    },
+    "fleet": {
+      "total": 590,
+      "online": 0,
+      "offline": 0,
+      "utilisation": 0
+    },
+    "power": {
+      "rate": 0.07,
+      "machine_watts": 3900,
+      "online_kw": 0,
+      "daily_cost": 0,
+      "max_daily_cost": 3865.68
+    },
+    "revenue": {
+      "btc_mined": null,
+      "usd": null,
+      "net_profit": null
+    },
+    "pools": {
+      "luxor": null,
+      "f2pool": {
+        "online": 0,
+        "offline": 0,
+        "hashrate_24h": 0
+      }
+    },
+    "down_workers": []
+  },
+  {
     "date": "2026-12-12",
     "timestamp": "2026-12-12T10:20:11.125Z",
     "btc": {
@@ -3261,43 +3298,6 @@
     "btc": {
       "price": 77313,
       "change24h": 0.10084947162963688,
-      "high24h": null,
-      "low24h": null
-    },
-    "fleet": {
-      "total": 590,
-      "online": 0,
-      "offline": 0,
-      "utilisation": 0
-    },
-    "power": {
-      "rate": 0.07,
-      "machine_watts": 3900,
-      "online_kw": 0,
-      "daily_cost": 0,
-      "max_daily_cost": 3865.68
-    },
-    "revenue": {
-      "btc_mined": null,
-      "usd": null,
-      "net_profit": null
-    },
-    "pools": {
-      "luxor": null,
-      "f2pool": {
-        "online": 0,
-        "offline": 0,
-        "hashrate_24h": 0
-      }
-    },
-    "down_workers": []
-  },
-  {
-    "date": "2026-09-13",
-    "timestamp": "2026-09-12T21:47:15.091Z",
-    "btc": {
-      "price": 77231,
-      "change24h": -0.11688737859941135,
       "high24h": null,
       "low24h": null
     },
